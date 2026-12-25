@@ -5,59 +5,62 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Учебный сайт — структура страницы</title>
     <link rel="stylesheet" href="src/assets/styles/style.css">
+    <link rel="stylesheet" href="src/assets/styles/layout.css">
 </head>
 <body>
 <a class="skip-link" href="#main-content">Перейти к содержимому</a>
 <header class="site-header">
-    <a href="index.html" aria-label="На главную">
-        <img src="src/assets/img/logo_utmn_mini2_rus.png" alt="Логотип учебного сайта" width="160">
-    </a>
+    <a class="site-brand" href="index.html">IT WEBSITE</a>
     <nav aria-label="Основная навигация">
         <ul>
-            <li><a href="#services">Услуги</a></li>
-            <li><a href="#industries">Отрасли</a></li>
-            <li><a href="#projects">Проекты</a></li>
-            <li><a href="#faq">Вопросы</a></li>
+            <li><a href="index.html#services">Услуги</a></li>
+            <li><a href="index.html#team">Медиа</a></li>
+            <li><a href="index.html#projects">Кейсы</a></li>
+            <li><a href="index.html#faq">Вопросы</a></li>
             <li><a href="contacts.html">Контакты</a></li>
         </ul>
     </nav>
-    <ul class="header-contacts">
-        <li><a href="tel:+73452597429">+7 (3452) 59-74-29</a></li>
-        <li><a href="mailto:common@utmn.ru">common@utmn.ru</a></li>
-    </ul>
+    <div class="header-contacts">
+        <div class="header-phones">
+            <img src="src/assets/img/figma/phone-blue.svg" alt="" width="24" height="24">
+            <a href="tel:+71111111111">+7 (111) 111 11 11</a>
+            <a href="tel:+71111111111">+7 (111) 111 11 11</a>
+        </div>
+        <a class="header-email" href="mailto:itcompany@mail.com">
+            <img src="src/assets/img/figma/mail-blue.svg" alt="" width="24" height="24">itcompany@mail.com
+        </a>
+    </div>
 </header>
 
 <main class="page-content" id="main-content">
-    <nav class="breadcrumbs" aria-label="Хлебные крошки">
-        <ol class="breadcrumbs__list">
-            <li class="breadcrumbs__item"><span aria-current="page">Главная</span></li>
-        </ol>
-    </nav>
     <section class="hero-section" aria-labelledby="hero-title">
         <div class="hero-copy">
             <div class="hero-intro">
-                <p class="section-label">Цифровые продукты / учебный проект</p>
-                <h1 class="title-main" id="hero-title">Разработка мобильных приложений и веб-сервисов</h1>
-                <p class="text">Учебный пример страницы о разработке цифровых продуктов.</p>
+                <h1 class="title-main" id="hero-title">Разработка <span>мобильных приложений</span> и <span>веб-сервисов</span> любой сложности</h1>
+                <p class="text">Создаём мобильные приложения для iOS и Android, которые переносят ваш бизнес на устройства ваших клиентов.</p>
             </div>
             <form class="hero-request-form" action="#" method="post">
-                <h2 class="title-section">Оставьте контакты</h2>
-                <p class="text">Заполните форму, чтобы заказать обратный звонок.</p>
+                <h2 class="title-section">Оставьте контакты — мы перезвоним вам<br>в течение 30 минут</h2>
                 <div class="hero-request-fields">
-                    <p class="text form-row">
+                    <div class="form-row">
                         <label for="hero-phone">Номер телефона</label>
-                        <input class="form-field" id="hero-phone" name="phone" type="tel" autocomplete="tel">
-                    </p>
-                    <p class="text form-row">
+                        <div class="phone-input"><span aria-hidden="true">🇰🇿</span><input id="hero-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (111) 111-11-11"></div>
+                    </div>
+                    <div class="form-row">
                         <label for="hero-name">Имя и фамилия</label>
-                        <input class="form-field" id="hero-name" name="name" type="text" autocomplete="name">
-                    </p>
-                    <button class="submit-button" type="submit">Получить консультацию</button>
+                        <input id="hero-name" name="name" type="text" autocomplete="name" placeholder="Иван Иванов">
+                    </div>
+                    <button class="submit-button" type="submit">Получить<br>консультацию</button>
                 </div>
             </form>
         </div>
-        <figure class="hero-visual">
-            <img src="src/assets/img/hero-apps.png" alt="Три экрана мобильных приложений: задачи, городской гид и доставка еды" width="1122" height="1402">
+        <figure class="hero-visual" aria-label="Экраны мобильного приложения">
+            <div class="hero-screen hero-screen--chat"><img src="src/assets/img/figma/chat.png" alt="" width="750" height="1624"></div>
+            <div class="hero-screen hero-screen--feed"><img src="src/assets/img/figma/feed.png" alt="" width="750" height="1624"></div>
+            <div class="hero-screen hero-screen--review"><img src="src/assets/img/figma/review.png" alt="" width="750" height="1624"></div>
+            <div class="hero-screen hero-screen--settings"><img src="src/assets/img/figma/settings.png" alt="" width="750" height="1624"></div>
+            <div class="hero-screen hero-screen--messages"><img src="src/assets/img/figma/messages.png" alt="" width="750" height="1624"></div>
+            <div class="hero-screen hero-screen--comments"><img src="src/assets/img/figma/comments.png" alt="" width="750" height="1624"></div>
         </figure>
     </section>
     <hr>
@@ -163,7 +166,7 @@
     </section>
     <hr>
 
-    <section class="team-section" aria-labelledby="team-title">
+    <section class="team-section" id="team" aria-labelledby="team-title">
         <div class="team-description">
             <h2 class="title-section" id="team-title">Наша команда</h2>
             <p class="text">Учебный блок о специалистах, которые работают над проектом.</p>
@@ -218,16 +221,14 @@
 </main>
 
 <footer class="site-footer">
-    <h3 class="title-section">Наши контакты</h3>
-    <p class="text">Учебная структура страницы по образцу макета.</p>
-    <hr>
-    <ul class="footer-contacts">
-        <li>ТюмГУ</li>
-        <li><a href="tel:+73452597429">+7 (3452) 59-74-29</a></li>
-        <li><a href="mailto:common@utmn.ru">common@utmn.ru</a></li>
-        <li><a href="contacts.html">Контакты</a></li>
-    </ul>
-    <p class="text">Студенческая практическая работа.</p>
+    <a class="footer-brand" href="index.html">IT WEBSITE</a>
+    <div class="footer-contacts">
+        <div><p><img src="src/assets/img/figma/phone.svg" alt="" width="24" height="24">Телефон</p><a href="tel:+77783959026">+7 (778) 395 90 26</a></div>
+        <div><p><img src="src/assets/img/figma/mail.svg" alt="" width="24" height="24">Почта</p><a href="mailto:mail@mail.com">mail@mail.com</a></div>
+        <div><p><img src="src/assets/img/figma/place.svg" alt="" width="24" height="24">Адрес</p><span>Город, улица, дом 90</span></div>
+        <div><p><img src="src/assets/img/figma/document.svg" alt="" width="24" height="24">Оставить заявку</p><a href="contacts.html">Оставить заявку</a></div>
+    </div>
+    <p class="footer-world"><img src="src/assets/img/figma/world.svg" alt="" width="31" height="16">Работаем по всему миру</p>
 </footer>
 </body>
 </html>
