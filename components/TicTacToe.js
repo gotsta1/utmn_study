@@ -31,10 +31,6 @@ export const TicTacToe = {
     [[1, 3], [2, 3], [3, 3]],
   ],
 
-  /**
-   * Функция инициализации элементов и запуска игры
-   * @returns {object} - текущий объект
-   */
   init({el, onMove}) {
     this.el = el
     this.onMove = onMove
@@ -42,10 +38,7 @@ export const TicTacToe = {
     
     return this
   },
-  
-  /**
-   * Функция инициализации слушателей события клика по ячейке
-   */
+
   initListeners() {
     this.boxes.forEach(box => {
       box.addEventListener('click', event => {
@@ -57,11 +50,9 @@ export const TicTacToe = {
           return
         }
 
-        // изменение значения элемента в матрице
         this.setBlockValue(event.target)
-        // изменение значения элемента в дом дереве
         this.setBlockDom(event.target)
-        
+
         if (this.checkForWin()) {
           this.setGameEndStatus()
           setTimeout(() => {
@@ -86,25 +77,15 @@ export const TicTacToe = {
     })
   },
 
-  /**
-   * Проверка на наличие пустых блоков
-   * @returns {boolean} - true если есть пустые блоки, false - если нет
-   */
   checkHasEmptyBlocks() {
     return this.matrix.some(row => row.some(value => value === null))
   },
 
-  /**
-   * Инициализация слушателя клика и вызов колбэка текущего хода
-   */
   startGame() {
     this.initListeners()
     this.onMove(this.isXTurn)
   },
 
-  /**
-   * Сброс данных и очищение дом дерева
-   */
   restartGame() {
     this.isGameEnd = false
     this.isXTurn = true
@@ -116,71 +97,36 @@ export const TicTacToe = {
       this.onMove(this.isXTurn)
     }
   },
-  
-  /**
-   * Проверка пустой ли блок
-   * @param {HTMLDivElement} target - ячейка в дом дереве
-   * @returns {boolean} - true если блок пустой
-   */
+
   isBlockEmpty(target) {
     const [row, col] = this.getBlockPosition(target)
     
     return !this.matrix[row - 1][col - 1]
   },
 
-  /**
-   * Получение позиции блока из dataset
-   * @param {HTMLDivElement} target - ячейка в дом дереве
-   * @returns {array} - массив со строкой и колонкой target вида [row, col]
-   */
   getBlockPosition(target) {
     const {row, col} = target.dataset
     
     return [row, col]
   },
-  
-  /**
-   * Изменение значения элемента в матрице
-   * Определяет значение [row, col] ячейки, после чего устанавливает
-   * значение в матрице для соответствующего поля
-   * @param {HTMLDivElement} target - ячейка в дом дереве
-   * @param {boolean?} clear - если true - отчистить ячейку в матрице
-   */
+
   setBlockValue(target, clear) {
     const [row, col] = this.getBlockPosition(target)
     this.matrix[row - 1][col - 1] = clear ? null : this.getCurrentTurnValue()
   },
 
-  /**
-   * Изменение значения элемента в дом дереве
-   * Определяет текущий ход, после чего устанавливает
-   * значение в дом дереве
-   * @param {HTMLDivElement} target - ячейка в дом дереве
-   * @param {boolean?} clear - если true - отчистить target
-   */
   setBlockDom(target, clear) {
     target.textContent = clear ? '' : this.getCurrentTurnValue()
   },
 
-  /**
-   * Получение строки с текущем ходом
-   * @returns {string} Текущий ход 'X' или 'O'
-   */
   getCurrentTurnValue() {
     return this.isXTurn ? 'X' : 'O'
   },
 
-  /**
-   * Изменение текущего хода в данных
-   */
   changeTurnValue() {
     this.isXTurn = !this.isXTurn
   },
 
-  /**
-   * Проверка победных комбинаций
-   * @returns {boolean} - true если кто-то победил
-   */
   checkForWin() {    
     for (let i = 0; i < this.wonCombinations.length; i++) {
       const [first, second, third] = this.wonCombinations[i]
@@ -197,9 +143,6 @@ export const TicTacToe = {
     return false
   },
 
-  /**
-   * Установить статус об окончании игры
-   */
   setGameEndStatus() {
     this.isGameEnd = true
   }
