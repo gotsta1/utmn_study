@@ -3,247 +3,211 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Учебный сайт — структура страницы</title>
+    <title>Разработка мобильных приложений — IT WEBSITE</title>
     <link rel="stylesheet" href="src/assets/styles/style.css">
 </head>
 <body>
-<a class="skip-link" href="#main-content">Перейти к содержимому</a>
 <header class="site-header">
     <details class="header-menu">
-        <summary><span class="menu-icon" aria-hidden="true"></span><span class="visually-hidden">Меню</span></summary>
-        <nav aria-label="Мобильная навигация">
-            <ul>
-                <li><a href="#services">Услуги</a></li>
-                <li><a href="#industries">Отрасли</a></li>
-                <li><a href="#projects">Проекты</a></li>
-                <li><a href="#faq">Вопросы</a></li>
-                <li><a href="contacts.html">Контакты</a></li>
-            </ul>
-            <a href="tel:+73452597429">+7 (3452) 59-74-29</a>
-            <a href="mailto:common@utmn.ru">common@utmn.ru</a>
-        </nav>
-    </details>
-    <a href="index.html" aria-label="На главную">
-        <img src="src/assets/img/logo_utmn_mini2_rus.png" alt="Логотип учебного сайта" width="160">
-    </a>
-    <nav aria-label="Основная навигация">
+        <summary aria-label="Открыть меню"><span class="menu-icon" aria-hidden="true"></span></summary>
+    <nav aria-label="Мобильная навигация">
         <ul>
-            <li><a href="#services">Услуги</a></li>
-            <li><a href="#industries">Отрасли</a></li>
-            <li><a href="#projects">Проекты</a></li>
-            <li><a href="#faq">Вопросы</a></li>
+            <li><a href="index.html#services">Услуги</a></li>
+            <li><a href="index.html#team">Медиа</a></li>
+            <li><a href="index.html#projects">Кейсы</a></li>
+            <li><a href="index.html#faq">Вопросы</a></li>
             <li><a href="contacts.html">Контакты</a></li>
         </ul>
     </nav>
-    <ul class="header-contacts">
-        <li><a href="tel:+73452597429">+7 (3452) 59-74-29</a></li>
-        <li><a href="mailto:common@utmn.ru">common@utmn.ru</a></li>
-    </ul>
-    <a class="header-contact-link" href="contacts.html">Контакты</a>
+    </details>
+    <a class="site-brand" href="index.html">IT WEBSITE</a>
+    <nav aria-label="Основная навигация">
+        <ul>
+            <li><a href="index.html#services">Услуги</a></li>
+            <li><a href="index.html#team">Медиа</a></li>
+            <li><a href="index.html#projects">Кейсы</a></li>
+            <li><a href="index.html#faq">Вопросы</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+    </nav>
+    <div class="header-contacts">
+        <div class="header-phones">
+            <img src="src/assets/img/figma/phone-blue.svg" alt="" width="24" height="24">
+            <a href="tel:+71111111111">+7 (111) 111 11 11</a>
+            <a href="tel:+71111111111">+7 (111) 111 11 11</a>
+        </div>
+        <a class="header-email" href="mailto:itcompany@mail.com">
+            <img src="src/assets/img/figma/mail-blue.svg" alt="" width="24" height="24">itcompany@mail.com
+        </a>
+    </div>
 </header>
 
 <main class="page-content" id="main-content">
-    <nav class="breadcrumbs" aria-label="Хлебные крошки">
-        <ol class="breadcrumbs__list">
-            <li class="breadcrumbs__item"><span aria-current="page">Главная</span></li>
-        </ol>
-    </nav>
     <section class="hero-section" aria-labelledby="hero-title">
-        <div class="hero-intro">
-            <p class="section-label">Цифровые продукты / учебный проект</p>
-            <h1 class="title-main" id="hero-title">Разработка мобильных приложений и веб-сервисов</h1>
-            <p class="text">Учебный пример страницы о разработке цифровых продуктов.</p>
-        </div>
-        <figure class="hero-visual">
-            <div class="hero-visual__column hero-visual__column--left" aria-hidden="true"></div>
-            <div class="hero-visual__column hero-visual__column--right" aria-hidden="true"></div>
-            <figcaption class="visually-hidden">Примеры экранов мобильных приложений</figcaption>
-        </figure>
-        <form class="hero-request-form" action="#" method="post">
-            <h2 class="title-section">Оставьте контакты</h2>
-            <p class="text">Заполните форму, чтобы заказать обратный звонок.</p>
-            <div class="hero-request-fields">
-                <p class="text form-row">
-                    <label for="hero-phone">Номер телефона</label>
-                    <input class="form-field" id="hero-phone" name="phone" type="tel" autocomplete="tel">
-                </p>
-                <p class="text form-row">
-                    <label for="hero-name">Имя и фамилия</label>
-                    <input class="form-field" id="hero-name" name="name" type="text" autocomplete="name">
-                </p>
-                <button class="submit-button" type="submit">Получить консультацию</button>
+        <div class="hero-copy">
+            <div class="hero-intro">
+                <h1 class="title-main" id="hero-title">Разработка <span>мобильных</span> и <span>веб-приложений</span> любой сложности</h1>
+                <p class="text">Создаём мобильные приложения для iOS и Android, которые переносят ваш бизнес на устройства ваших клиентов.</p>
             </div>
-        </form>
+            <form class="hero-request-form" action="#" method="post">
+                <h2 class="title-section">Оставьте контакты — перезвоним<br>в течение 30 минут</h2>
+                <div class="hero-request-fields">
+                    <div class="form-row">
+                        <label for="hero-phone">Номер телефона</label>
+                        <div class="phone-input"><span aria-hidden="true">🇰🇿</span><input id="hero-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (111) 111-11-11"></div>
+                    </div>
+                    <div class="form-row">
+                        <label for="hero-name">Имя и фамилия</label>
+                        <input id="hero-name" name="name" type="text" autocomplete="name" placeholder="Иван Иванов">
+                    </div>
+                    <button class="submit-button" type="submit">Получить <br>консультацию</button>
+                </div>
+            </form>
+        </div>
+        <figure class="hero-visual" aria-label="Экраны мобильного приложения">
+            <div class="hero-screen hero-screen--chat"></div>
+            <div class="hero-screen hero-screen--feed"></div>
+            <div class="hero-screen hero-screen--review"></div>
+            <div class="hero-screen hero-screen--settings"></div>
+            <div class="hero-screen hero-screen--messages"></div>
+            <div class="hero-screen hero-screen--comments"></div>
+        </figure>
     </section>
     <hr>
 
     <section class="services-section" id="services" aria-labelledby="services-title">
         <div class="services-description">
             <h2 class="title-section" id="services-title">Полный цикл разработки</h2>
-            <p class="text">Команда работает над продуктом от первой идеи до запуска.</p>
+            <p class="text">Используем проверенные технологии</p>
             <h3 class="title-small">Веб-разработка</h3>
-            <p class="text">Сайты, интерфейсы и онлайн-сервисы.</p>
+            <p class="text technologies">PHP <span>/</span> JavaScript <span>/</span> Node.js <span>/</span> Web Socket <span>/</span> Socket.io <span>/</span> Vue.js <span>/</span> Nuxt <span>/</span> MySQL <span>/</span> Laravel <span>/</span> Go <span>/</span> Django <span>/</span> Python</p>
             <h3 class="title-small">Мобильная разработка</h3>
-            <p class="text">Приложения для телефонов и планшетов.</p>
+            <p class="text technologies">Swift <span>/</span> Kotlin <span>/</span> Alamofire <span>/</span> Firebase <span>/</span> CoreData <span>/</span> Room <span>/</span> Realm <span>/</span> Coroutine <span>/</span> RxJava <span>/</span> RxSwift <span>/</span> Unit Test <span>/</span> Navigation</p>
         </div>
         <aside class="services-menu" aria-label="Услуги разработки">
-            <h3 class="title-small">Наши услуги</h3>
             <ul>
-                <li>Разработка для iOS</li>
-                <li>Разработка для Android</li>
-                <li>Веб-разработка</li>
-                <li>Дизайн интерфейсов</li>
-                <li>Тестирование</li>
-                <li>Запуск продукта</li>
-                <li>Консультации по технологиям</li>
+                <li><a href="contacts.html">Разработка для iOS<img src="src/assets/img/figma/chevron.svg" alt="" width="24" height="24"></a></li>
+                <li><a href="contacts.html">Разработка для Android<img src="src/assets/img/figma/chevron.svg" alt="" width="24" height="24"></a></li>
+                <li><a href="contacts.html">Веб-разработка<img src="src/assets/img/figma/chevron.svg" alt="" width="24" height="24"></a></li>
+                <li><a href="contacts.html">Дизайн интерфейсов<img src="src/assets/img/figma/chevron.svg" alt="" width="24" height="24"></a></li>
+                <li><a href="contacts.html">Тестирование<img src="src/assets/img/figma/chevron.svg" alt="" width="24" height="24"></a></li>
+                <li><a href="contacts.html">Запуск продукта<img src="src/assets/img/figma/chevron.svg" alt="" width="24" height="24"></a></li>
+                <li><a href="contacts.html">Консультации по технологиям<img src="src/assets/img/figma/chevron.svg" alt="" width="24" height="24"></a></li>
             </ul>
         </aside>
     </section>
     <hr>
 
     <section class="industries-section" id="industries" aria-labelledby="industries-title">
-        <h2 class="title-section" id="industries-title">Отрасли, с которыми мы работаем</h2>
-        <p class="text">Примеры сфер, в которых полезны цифровые продукты.</p>
+        <h2 class="title-section" id="industries-title">Более <span>100</span> проектов<br>в <span>15</span> отраслях</h2>
         <ul class="industries-list">
-            <li>Социальные сети</li>
-            <li>Образование</li>
-            <li>Дополненная реальность</li>
-            <li>Фитнес и спорт</li>
-            <li>Транспорт</li>
-            <li>Медицина</li>
-            <li>Рестораны</li>
-            <li>Торговые площадки</li>
-            <li>Онлайн-курсы</li>
+            <li><img src="src/assets/img/figma/industry-1.png" alt="" width="48" height="48"><span>Социальные сети</span></li>
+            <li><img src="src/assets/img/figma/industry-2.png" alt="" width="48" height="48"><span>Фитнес и спорт</span></li>
+            <li><img src="src/assets/img/figma/industry-3.png" alt="" width="48" height="48"><span>Банки</span></li>
+            <li><img src="src/assets/img/figma/industry-4.png" alt="" width="48" height="48"><span>Строительство</span></li>
+            <li><img src="src/assets/img/figma/industry-5.png" alt="" width="48" height="48"><span>Игровые проекты</span></li>
+            <li><img src="src/assets/img/figma/industry-6.png" alt="" width="48" height="48"><span>Образование</span></li>
+            <li><img src="src/assets/img/figma/industry-7.png" alt="" width="48" height="48"><span>Авто и транспорт</span></li>
+            <li><img src="src/assets/img/figma/industry-8.png" alt="" width="48" height="48"><span>Медицина и здоровье</span></li>
+            <li><img src="src/assets/img/figma/industry-9.png" alt="" width="48" height="48"><span>Рестораны и доставка еды</span></li>
+            <li><img src="src/assets/img/figma/industry-10.png" alt="" width="48" height="48"><span>Маркетплейсы</span></li>
+            <li><img src="src/assets/img/figma/industry-11.png" alt="" width="48" height="48"><span>Дополненная реальность</span></li>
+            <li><img src="src/assets/img/figma/industry-12.png" alt="" width="48" height="48"><span>Сериалы</span></li>
+            <li><img src="src/assets/img/figma/industry-13.png" alt="" width="48" height="48"><span>Стартапы</span></li>
+            <li><img src="src/assets/img/figma/industry-14.png" alt="" width="48" height="48"><span>Религия</span></li>
+            <li><img src="src/assets/img/figma/industry-15.png" alt="" width="48" height="48"><span>Онлайн-курсы</span></li>
         </ul>
     </section>
-    <hr>
-
     <section class="projects-section" id="projects" aria-labelledby="projects-title">
         <h2 class="title-section" id="projects-title">Проекты, которыми мы гордимся</h2>
-        <p class="text">Здесь показаны учебный проект и примеры других работ.</p>
-        <ul class="project-names">
-            <li>Планировщик проектов</li>
-            <li>Учебный портал</li>
-            <li>Городской гид</li>
-            <li>Сервис доставки</li>
-            <li>Мобильный банк</li>
-        </ul>
+        <p class="text projects-intro">Гордимся нашими клиентами и созданными вместе продуктами. Ценим долгосрочное сотрудничество.</p>
+        <div class="project-tabs">
+            <ul class="project-names"><li class="project-name--active">I-teka</li><li>Dauletten</li><li>Guru Bosch</li><li>Santo</li><li>Home Credit Bank</li><li>BI Partners</li><li>Europharma</li></ul>
+            <a class="project-more" href="contacts.html">Ещё 100 проектов</a>
+        </div>
         <article class="project-case" aria-labelledby="project-case-title">
             <div class="project-case-description">
-                <h3 class="title-small" id="project-case-title">Планировщик проектов</h3>
-                <p class="text">Учебный концепт интерфейса для задач, сроков и совместной работы.</p>
-                <ul>
-                    <li>Структура задач</li>
-                    <li>Панель проектов</li>
-                    <li>Адаптивный интерфейс</li>
-                </ul>
+                <h3 class="title-section" id="project-case-title">I-teka</h3>
+                <p class="text">Приложение помогает найти лекарства по наличию в аптеках города. Во время карантина оно помогло многим людям, что делает проект ещё ценнее.</p>
+                <p class="project-stack">Бизнес-анализ <span>/</span> iOS <span>/</span> Android <span>/</span> QA <span>/</span> UI/UX-дизайн</p>
+                <div class="project-tags"><span><img src="src/assets/img/figma/project-place.png" alt="" width="24" height="24">Казахстан</span><span><img src="src/assets/img/figma/project-work.png" alt="" width="24" height="24">Медицина</span></div>
+                <dl class="project-stats"><div><dt>400%</dt><dd>Рост пользователей</dd></div><div><dt>+ 200 000</dt><dd>Активных пользователей</dd></div></dl>
+                <div class="store-badges"><img src="src/assets/img/figma/app-store.png" alt="Загрузить в App Store" width="148" height="40"><img src="src/assets/img/figma/google-play.png" alt="Доступно в Google Play" width="136" height="40"></div>
             </div>
-            <figure class="project-case-image">
-                <img src="src/assets/img/projects.png" alt="Экран с примерами цифровых проектов" width="1188" height="810" loading="lazy">
-                <figcaption>Учебная иллюстрация проекта</figcaption>
-            </figure>
+            <figure class="project-case-image"><img src="src/assets/img/figma/case-phones.png" alt="Два экрана приложения I-teka для поиска лекарств" width="1200" height="652" loading="lazy"></figure>
         </article>
     </section>
-    <hr>
-
     <section class="project-discussion-section" aria-labelledby="discussion-title">
-        <div class="project-discussion-intro">
-            <h2 class="title-section" id="discussion-title">Обсудим ваш проект</h2>
-            <p class="text">Оставьте контакты, чтобы обсудить вашу идею.</p>
-        </div>
-        <form class="project-discussion-form" action="#" method="post">
-            <p class="text form-row">
-                <label for="discussion-phone">Номер телефона</label>
-                <input class="form-field" id="discussion-phone" name="phone" type="tel" autocomplete="tel">
-            </p>
-            <p class="text form-row">
-                <label for="discussion-name">Имя и фамилия</label>
-                <input class="form-field" id="discussion-name" name="name" type="text" autocomplete="name">
-            </p>
-            <button class="submit-button" type="submit">Обсудить проект</button>
-        </form>
-    </section>
-    <hr>
+        <div class="project-discussion-intro"><h2 class="title-section" id="discussion-title">Обсудим<br>ваш проект</h2><p class="text">Разберёмся, как создать эффективное приложение, сколько оно будет стоить и какие сроки потребуются.</p></div>
+        <form class="lead-form" action="#" method="post">
+                <div class="lead-fields">
+                    <div class="lead-field">
+                        <label for="discussion-phone">Номер телефона</label>
+                        <div class="phone-input"><span aria-hidden="true">🇰🇿</span><input id="discussion-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (111) 111-11-11"></div>
+                    </div>
+                    <div class="lead-field"><label for="discussion-name">Имя и фамилия</label><input id="discussion-name" name="name" type="text" autocomplete="name" placeholder="Иван Иванов"></div>
 
+                </div>
+                <button class="submit-button" type="submit">Обсудить проект</button>
+            </form>
+    </section>
     <section class="development-stages-section" aria-labelledby="stages-title">
         <h2 class="title-section" id="stages-title">Этапы разработки приложения</h2>
         <ol class="development-stages-list">
-            <li><article class="development-stage"><h3 class="title-small">Анализ</h3><p class="text">Определяем задачу и собираем требования.</p></article></li>
-            <li><article class="development-stage"><h3 class="title-small">Дизайн</h3><p class="text">Продумываем интерфейс и путь пользователя.</p></article></li>
-            <li><article class="development-stage"><h3 class="title-small">Разработка</h3><p class="text">Создаём цифровой продукт.</p></article></li>
-            <li><article class="development-stage"><h3 class="title-small">Тестирование</h3><p class="text">Проверяем работу продукта.</p></article></li>
-            <li><article class="development-stage"><h3 class="title-small">Запуск</h3><p class="text">Готовим продукт к публикации.</p></article></li>
-            <li><article class="development-stage"><h3 class="title-small">Поддержка</h3><p class="text">Поддерживаем и улучшаем продукт.</p></article></li>
+            <li><article class="development-stage"><div class="stage-heading"><img src="src/assets/img/figma/stage-1.png" alt="" width="48" height="48"><h3 class="title-small">Анализ</h3></div><p class="text">Составляем техническое задание с учётом бизнес-процессов, технологий заказчика и потребностей пользователей.</p></article></li>
+            <li><article class="development-stage"><div class="stage-heading"><img src="src/assets/img/figma/stage-2.png" alt="" width="48" height="48"><h3 class="title-small">Дизайн</h3></div><p class="text">Адаптируем фирменный стиль к требованиям платформ. Создаём удобные и понятные интерфейсы.</p></article></li>
+            <li><article class="development-stage"><div class="stage-heading"><img src="src/assets/img/figma/stage-3.png" alt="" width="48" height="48"><h3 class="title-small">Разработка</h3></div><p class="text">Создаём расширяемую архитектуру, пишем чистый и стабильный код. Интегрируемся с технологиями заказчика.</p></article></li>
+            <li><article class="development-stage"><div class="stage-heading"><img src="src/assets/img/figma/stage-4.png" alt="" width="48" height="48"><h3 class="title-small">Тестирование</h3></div><p class="text">Проводим функциональное тестирование и исправляем ошибки. Адаптируем приложение к разрешениям экранов.</p></article></li>
+            <li><article class="development-stage"><div class="stage-heading"><img src="src/assets/img/figma/stage-5.png" alt="" width="48" height="48"><h3 class="title-small">Запуск</h3></div><p class="text">Оформляем страницу приложения и публикуем его в App Store и Google Play.</p></article></li>
+            <li><article class="development-stage"><div class="stage-heading"><img src="src/assets/img/figma/stage-6.png" alt="" width="48" height="48"><h3 class="title-small">Поддержка</h3></div><p class="text">Следим за стабильностью приложения, обновляем его для новых устройств и версий iOS и Android.</p></article></li>
         </ol>
     </section>
-    <hr>
-
-    <section class="team-section" aria-labelledby="team-title">
-        <div class="team-description">
-            <h2 class="title-section" id="team-title">Наша команда</h2>
-            <p class="text">Учебный блок о специалистах, которые работают над проектом.</p>
-            <ul class="team-roles">
-                <li>Дизайнеры</li>
-                <li>Разработчики</li>
-                <li>Тестировщики</li>
-            </ul>
-        </div>
-        <figure class="team-image">
-            <img src="src/assets/img/team.png" alt="Команда обсуждает проект за рабочим столом" width="1674" height="750" loading="lazy">
-            <figcaption>Учебная иллюстрация рабочего места</figcaption>
-        </figure>
+    <section class="team-section" id="team" aria-labelledby="team-title">
+        <h2 class="title-section" id="team-title">Наша команда</h2>
+        <p class="text team-intro">Thousand — digital-команда полного цикла: аналитика продукта, дизайн, веб-разработка и мобильные приложения.</p>
+        <dl class="team-stats"><div><dt>28</dt><dd>специалистов</dd></div><div><dt>+100</dt><dd>проектов</dd></div><div><dt>7 лет</dt><dd>в сфере IT</dd></div></dl>
+        <p class="text team-description">Все необходимые специалисты — от дизайнера до тестировщика — в нашей команде. Нанимаем лучших на рынке: это дорого, но того стоит.</p>
+        <figure class="team-image"><img class="team-photo" src="src/assets/img/figma/team.png" alt="Команда Thousand" width="1160" height="518" loading="lazy"><img class="team-play" src="src/assets/img/figma/play.png" alt="Видеопревью команды" width="60" height="60"></figure>
     </section>
-    <hr>
-
     <section class="ebook-section" aria-labelledby="ebook-title">
-        <h2 class="title-section" id="ebook-title">Получите книгу</h2>
-        <p class="text">Учебный блок с формой для получения электронного пособия.</p>
-        <form class="ebook-request-form" action="#" method="post">
-            <p class="text form-row">
-                <label for="ebook-email">Электронная почта</label>
-                <input class="form-field" id="ebook-email" name="email" type="email" autocomplete="email">
-            </p>
-            <p class="text form-row">
-                <label for="ebook-name">Имя и фамилия</label>
-                <input class="form-field" id="ebook-name" name="name" type="text" autocomplete="name">
-            </p>
-            <button class="submit-button" type="submit">Получить книгу</button>
-        </form>
-        <div class="ebook-cover" aria-hidden="true">10</div>
+        <h2 class="title-section" id="ebook-title">Получите книгу бесплатно,<br> оставив свои контакты</h2>
+        <form class="lead-form lead-form--ebook" action="#" method="post">
+                <div class="lead-fields">
+                    <div class="lead-field">
+                        <label for="ebook-phone">Номер телефона</label>
+                        <div class="phone-input"><span aria-hidden="true">🇰🇿</span><input id="ebook-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (111) 111-11-11"></div>
+                    </div>
+                    <div class="lead-field"><label for="ebook-name">Имя и фамилия</label><input id="ebook-name" name="name" type="text" autocomplete="name" placeholder="Иван Иванов"></div>
+                    <div class="lead-field lead-field--email"><label for="ebook-email">Электронная почта</label><input id="ebook-email" name="email" type="email" autocomplete="email" placeholder="mail@mail.com"></div>
+                </div>
+                <button class="submit-button" type="submit">Получить книгу на почту</button>
+            </form>
+        <figure class="ebook-cover"><img src="src/assets/img/figma/book.png" alt="Книга «Топ 10 ошибок при разработке мобильных приложений»" width="344" height="520" loading="lazy"></figure>
     </section>
-    <hr>
-
     <section class="faq-section" id="faq" aria-labelledby="faq-title">
         <h2 class="title-section" id="faq-title">Частые вопросы</h2>
         <div class="faq-questions">
-            <details class="faq-item">
-                <summary>Сколько стоит мобильное приложение?</summary>
-                <p class="text">Стоимость зависит от функций и объёма проекта.</p>
-            </details>
-            <details class="faq-item">
-                <summary>Сколько времени занимает разработка?</summary>
-                <p class="text">Срок зависит от требований и объёма тестирования.</p>
-            </details>
-            <details class="faq-item">
-                <summary>Вы поддерживаете продукт после запуска?</summary>
-                <p class="text">Поддержку можно включить в план проекта.</p>
-            </details>
+            <div class="faq-column">
+                <details class="faq-item"><summary>Сколько стоит мобильное приложение?</summary><p class="text">Стоимость зависит от функций и сложности проекта. Обсудим требования и подготовим оценку.</p></details>
+                <details class="faq-item"><summary>Вы предоставляете гарантию на приложение?</summary><p class="text">Условия гарантийной поддержки согласовываются перед началом разработки.</p></details>
+            </div>
+            <div class="faq-column">
+                <details class="faq-item" open><summary>Сколько времени занимает разработка?</summary><div class="faq-answer"><p class="text">Срок зависит от требований к мобильному приложению, особенностей компании и пожеланий заказчика.</p><p class="text">Средние сроки от старта до готового приложения:<br>Средние проекты — до <strong>3 месяцев</strong>.<br>Крупные проекты — около <strong>4–6 месяцев</strong>.<br>Чтобы точнее оценить срок, нужно определить главную задачу приложения, продумать его логику и функции.</p></div></details>
+                <details class="faq-item"><summary>Вы гарантируете конфиденциальность идеи?</summary><p class="text">Перед обсуждением проекта можно согласовать условия конфиденциальности.</p></details>
+            </div>
         </div>
     </section>
-    <hr>
 </main>
 
 <footer class="site-footer">
-    <h3 class="title-section">Наши контакты</h3>
-    <p class="text">Учебная структура страницы по образцу макета.</p>
-    <hr>
-    <ul class="footer-contacts">
-        <li>ТюмГУ</li>
-        <li><a href="tel:+73452597429">+7 (3452) 59-74-29</a></li>
-        <li><a href="mailto:common@utmn.ru">common@utmn.ru</a></li>
-        <li><a href="contacts.html">Контакты</a></li>
-    </ul>
-    <p class="text">Студенческая практическая работа.</p>
+    <a class="footer-brand" href="index.html">IT WEBSITE</a>
+    <div class="footer-contacts">
+        <div><p><img src="src/assets/img/figma/phone.svg" alt="" width="24" height="24">Телефон</p><a href="tel:+77783959026">+7 (778) 395 90 26</a></div>
+        <div><p><img src="src/assets/img/figma/mail.svg" alt="" width="24" height="24">Почта</p><a href="mailto:mail@mail.com">mail@mail.com</a></div>
+        <div><p><img src="src/assets/img/figma/place.svg" alt="" width="24" height="24">Адрес</p><span>Город, улица, дом 90</span></div>
+        <div><p><img src="src/assets/img/figma/document.svg" alt="" width="24" height="24">Оставить заявку</p><a href="contacts.html">Оставить заявку</a></div>
+    </div>
+    <p class="footer-world"><img src="src/assets/img/figma/world.svg" alt="" width="31" height="16">Работаем по всему миру</p>
 </footer>
 </body>
 </html>
